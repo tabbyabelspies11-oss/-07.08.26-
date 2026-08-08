@@ -1,0 +1,1 @@
+Configuring a local environment or HTTP Server will allow you to preview these static files. You can just do right-click on index.html and "Open with Live Server" if you have the VS Code extension, or just open `index.html` in your browser.

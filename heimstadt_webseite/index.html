@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Heimstadt RP</title>
+    <!-- CSS und FontAwesome für Icons -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="logo">
+            <img id="nav-logo" src="" alt="Logo">
+            <span id="nav-name">Heimstadt RP</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Startseite</a></li>
+            <li><a href="#about">Über uns</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#rules">Regeln</a></li>
+        </ul>
+    </nav>
+
+    <!-- HEADER / HERO BEREICH -->
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 id="hero-title">Willkommen</h1>
+            <p id="hero-subtitle">Dein Roleplay Server</p>
+            <div class="hero-buttons">
+                <a id="btn-join" href="#" class="btn primary-btn"><i class="fas fa-play"></i> Beitreten</a>
+                <a id="btn-discord" href="#" class="btn secondary-btn" target="_blank"><i class="fab fa-discord"></i> Discord</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ÜBER UNS -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 id="about-title">Über uns</h2>
+            <p id="about-desc">Lade Daten...</p>
+            
+            <div class="server-info">
+                <div class="info-box">
+                    <i class="fas fa-server"></i>
+                    <h3>Server IP</h3>
+                    <p id="server-ip">laden...</p>
+                </div>
+                <div class="info-box">
+                    <i class="fas fa-globe"></i>
+                    <h3>Domain</h3>
+                    <p id="server-domain">laden...</p>
+                </div>
+                <div class="info-box">
+                    <i class="fas fa-signal"></i>
+                    <h3>Status</h3>
+                    <p id="server-status" class="status-online">laden...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section bg-dark">
+        <div class="container">
+            <h2>Unsere Features</h2>
+            <div id="features-grid" class="grid">
+                <!-- Features werden hier automatisch per JS eingefügt -->
+            </div>
+        </div>
+    </section>
+
+    <!-- REGELN -->
+    <section id="rules" class="section">
+        <div class="container">
+            <h2>Regelwerk (Auszug)</h2>
+            <p style="text-align: center; margin-bottom: 2rem;">Bitte beachte, dass dies nur ein Auszug ist. Das vollständige Regelwerk findest du auf unserem Discord.</p>
+            <ol id="rules-list" class="rules-list">
+                <!-- Regeln werden hier automatisch per JS eingefügt -->
+            </ol>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 <span id="footer-name">Heimstadt RP</span>. Alle Rechte vorbehalten. | <a id="footer-domain" href="#">heimstadt-rp.com</a></p>
+    </footer>
+
+    <!-- SKRIPTE -->
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
